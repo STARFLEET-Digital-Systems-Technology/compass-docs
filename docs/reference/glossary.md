@@ -8,6 +8,10 @@
 
 **EC** — Executive Committee. SFI's governing body at the fleet level.
 
+**Fleet Staff** — The Fleet section's staff pages: STARFLEET Command and the fleet office trees. Replaced the old Fleet Positions page. See [Staffing Trees](../staff/index.md).
+
+**Linked post** — A post that mirrors a post in another staffing tree: it shows that post's holder and is filled there. See [Linked posts](../staff/managing.md#linked-posts).
+
 **LOA** — Leave of Absence. A temporary inactive status for members who intend to return.
 
 **OCC** — Officer Candidate Course. An academy track for officer advancement.
@@ -17,6 +21,8 @@
 **Permanent Points** — Cumulative point total driving promotion eligibility. Earned through events, awards, academy completions, and leadership positions.
 
 **RC** — Regional Coordinator. The regional administrator responsible for a group of ships.
+
+**Staffing tree** — A record of a headquarters' posts and who holds them, laid out in groups up to eight levels deep. See [Staffing Trees](../staff/index.md).
 
 **RCOS** — Regional Chief of Staff. Assists the RC in regional operations.
 

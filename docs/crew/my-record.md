@@ -54,7 +54,7 @@ Your ten most recent events, with type, whether you wore uniform, and the points
 
 - **Service Stats** — events attended, uniform compliance (the share of events you wore uniform to), and time in service
 - **Training Status** — OTS, OCC and SFDPP, each with its completion date
-- **Positions** — your current ship and regional positions, with how long you've held them. **Full History** lists every position you've held.
+- **Positions** — your current ship, regional and fleet positions, with how long you've held them. Fleet positions name the [staffing tree](../staff/index.md) and group they belong to. **Full History** lists every position you've held.
 - **Departments** — the departments you belong to and your role in each
 - **Membership** — whether your SFI membership is active, when it expires, and how many days remain
 - **Promotion Progress** — your next rank and the three checks: time in grade, points, and course prerequisites

@@ -9,6 +9,7 @@
 - [Promotions Guide](co-guide/promotions.md) — Submit promotions and track requirements.
 - [Events Guide](co-guide/events.md) — Log meetings and track attendance.
 - [Set Up or Recover Your Account](crew/verify-account.md) — No welcome email, or forgot your password? Use your db.sfi.org account.
+- [Staffing Trees](staff/index.md) — Who holds each EC, fleet office, Academy, SFSO, SFMC and auxiliary headquarters post.
 
 ## What is COMPASS?
 

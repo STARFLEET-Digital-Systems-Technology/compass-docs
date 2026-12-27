@@ -71,6 +71,9 @@ nav:
     - Unassigned Members: rc-guide/unassigned-members.md
     - Unassigned Member Promotions: rc-guide/unassigned-promotions.md
     - SFI Eligibility Sync: rc-guide/sfi-eligibility-sync.md
+  - Fleet & Auxiliary Staff:
+    - Staffing Trees: staff/index.md
+    - Running a Staffing Tree: staff/managing.md
   - Reference:
     - Rank Chart: reference/ranks.md
     - Promotion Point System: reference/promotion-points.md
