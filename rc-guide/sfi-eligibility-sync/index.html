@@ -1729,6 +1729,34 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#the-nightly-sync" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The nightly sync
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="The nightly sync">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#rank" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Rank
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#how-often-to-sync" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2099,6 +2127,34 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#the-nightly-sync" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The nightly sync
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="The nightly sync">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#rank" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Rank
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#how-often-to-sync" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2154,6 +2210,10 @@
 <h1 id="sfi-eligibility-sync">SFI Eligibility Sync<a class="headerlink" href="#sfi-eligibility-sync" title="Permanent link">&para;</a></h1>
 <p>The SFI Eligibility Sync pulls current membership status, OTS/OCC completions, academy records, and SFI affiliations directly from db.sfi.org for every crew member on a ship. This keeps COMPASS promotion eligibility calculations accurate without requiring manual data entry.</p>
 <p>Go to <strong>Command Dashboard → SFI Database Sync</strong> to sync your own ship.</p>
+<div class="admonition info">
+<p class="admonition-title">COMPASS also syncs every member each week</p>
+<p>You don't have to remember to sync. Every night COMPASS checks about 350 members against db.sfi.org, never-checked and longest-ago first, so every active member is refreshed about once a week. A manual sync still works at any time and is the quick way to pick up a change today. See <a href="#the-nightly-sync">The nightly sync</a>.</p>
+</div>
 <div class="admonition note">
 <p class="admonition-title">Other ships in your region</p>
 <p>The Regional Dashboard doesn't link to other ships' sync pages. To sync one member on another ship, open their record (Regional Dashboard → the ship's <strong>Roster</strong> → the member) and click <strong>Sync SFI Data</strong>. A full-ship sync for another chapter is run by that ship's CO or XO.</p>
@@ -2252,11 +2312,43 @@
 </table>
 <p>Members with warnings or missing requirements will stand out visually — use this view to identify who needs to complete training before their next promotion.</p>
 <hr />
+<h2 id="the-nightly-sync">The nightly sync<a class="headerlink" href="#the-nightly-sync" title="Permanent link">&para;</a></h2>
+<p>Each night COMPASS reads db.sfi.org's eligibility page for about 350 members, the ones it hasn't checked yet or checked longest ago, and skips anyone synced in the last six days (a manual sync counts). It updates the same things a manual sync does: membership expiration, OTS and OCC, affiliations, SFDPP, academy courses, awards and rank.</p>
+<h3 id="rank">Rank<a class="headerlink" href="#rank" title="Permanent link">&para;</a></h3>
+<p>db.sfi.org is the official record of rank, so the nightly sync brings COMPASS into line with it:</p>
+<table>
+<thead>
+<tr>
+<th>db.sfi.org shows</th>
+<th>What COMPASS does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>The same rank</strong></td>
+<td>Takes db.sfi.org's date of rank if it differs.</td>
+</tr>
+<tr>
+<td><strong>A higher rank</strong></td>
+<td>Applies it as an approved promotion. The member is congratulated only if they're on a COMPASS ship and db.sfi.org dates the promotion within the last 14 days; an older promotion is COMPASS catching up, and is applied quietly.</td>
+</tr>
+<tr>
+<td><strong>A lower rank</strong>, member on a ship</td>
+<td>Leaves the rank alone and asks the ship's CO and XO (the RC, if the ship has no CO) to decide on the <strong>Rank Differences</strong> page linked from the notice: accept db.sfi.org's rank, or keep COMPASS's and correct db.sfi.org. Each difference is asked about once.</td>
+</tr>
+<tr>
+<td><strong>A lower rank</strong>, member with no ship</td>
+<td>Takes db.sfi.org's rank.</td>
+</tr>
+</tbody>
+</table>
+<p>A difference closes by itself as soon as the two ranks agree again.</p>
+<hr />
 <h2 id="how-often-to-sync">How Often to Sync<a class="headerlink" href="#how-often-to-sync" title="Permanent link">&para;</a></h2>
-<p>Run a sync at least monthly — ideally before processing any promotions or submitting regional reports. Since OTS and OCC completions in db.sfi.org are what gate officer promotions, stale data here is the most common cause of "member shows ineligible but should qualify" issues.</p>
+<p>The nightly sync keeps everyone within about a week of db.sfi.org. Sync by hand when you need today's data: before processing a promotion, or when a member has just finished training.</p>
 <div class="admonition tip">
 <p class="admonition-title">Tip</p>
-<p>If a crew member just completed OTS or OCC, run an individual sync for that member immediately rather than waiting for the monthly sync. The sync is fast for a single member.</p>
+<p>If a crew member just completed OTS or OCC, run an individual sync for that member rather than waiting for the nightly sync to reach them. The sync is fast for a single member.</p>
 </div>
 <hr />
 <h2 id="individual-member-sync">Individual Member Sync<a class="headerlink" href="#individual-member-sync" title="Permanent link">&para;</a></h2>

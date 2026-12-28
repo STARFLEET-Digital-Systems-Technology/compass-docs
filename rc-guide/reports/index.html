@@ -1410,6 +1410,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#msr-history" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        MSR History
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#activity-summary" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2121,6 +2132,17 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#msr-history" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        MSR History
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#activity-summary" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2218,7 +2240,7 @@
 
 
 <h1 id="regional-reports">Regional Reports<a class="headerlink" href="#regional-reports" title="Permanent link">&para;</a></h1>
-<p>Regional reports pull together figures from every chapter in your region. Each one can be narrowed to a single ship, and four of them export to CSV for spreadsheets or your own reporting.</p>
+<p>Regional reports pull together figures from every chapter in your region. Most can be narrowed to a single ship, and five of them export to CSV for spreadsheets or your own reporting.</p>
 <div class="admonition note">
 <p class="admonition-title">About the screenshots</p>
 <p>The screenshots on this page come from a test copy of COMPASS.</p>
@@ -2243,13 +2265,52 @@
 </tr>
 </tbody>
 </table>
-<p>Every report covers <strong>your own region</strong>. Fleet officers who oversee several regions can choose which region to view.</p>
+<p>Every report covers <strong>your own region</strong>. Fleet officers and admins who can see more than one region get a <strong>Region</strong> selector at the top of every report; the region you pick stays selected as you move between reports.</p>
 <hr />
 <h2 id="opening-the-reports">Opening the reports<a class="headerlink" href="#opening-the-reports" title="Permanent link">&para;</a></h2>
-<p>Go to <strong>Regional Dashboard → Regional Actions → Regional Reports</strong>.</p>
+<p>Go to <strong>Regional Dashboard → Regional Actions → Reports</strong>.</p>
 <p><img alt="Regional Reports" src="../../img/Region%20-%20Reports.png" /></p>
-<p>Every report has a <strong>Ship</strong> filter at the top. Leave it on <strong>All Ships (Region)</strong> for the whole region, or pick one chapter. Where a report has an <strong>Export CSV</strong> button, the export uses the same filters you've chosen.</p>
+<p>Most reports have a <strong>Ship</strong> filter at the top. Leave it on <strong>All Ships (Region)</strong> for the whole region, or pick one chapter. Where a report has an <strong>Export CSV</strong> button, the export uses the same filters you've chosen.</p>
 <hr />
+<h2 id="msr-history">MSR History<a class="headerlink" href="#msr-history" title="Permanent link">&para;</a></h2>
+<p>Every active chapter in your region, on COMPASS or not, with a month-by-month record of its Monthly Status Reports for the last 12 months. COMPASS ships are listed first. db.sfi.org is the record; COMPASS reads it every night, and the page says when it last did.</p>
+<p>Each month is the month a report <strong>covers</strong>. db.sfi.org files a report under the following month's date: the report for November's activity appears there dated December 1, and shows here under November. The last column, <strong>now</strong>, is the report due by the 10th of this month.</p>
+<table>
+<thead>
+<tr>
+<th>Mark</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>✓</td>
+<td>Submitted and reviewed by fleet</td>
+</tr>
+<tr>
+<td>●</td>
+<td>Submitted</td>
+</tr>
+<tr>
+<td>✕</td>
+<td>No MSR on db.sfi.org</td>
+</tr>
+<tr>
+<td>–</td>
+<td>Before the chapter was commissioned or first reported</td>
+</tr>
+<tr>
+<td>·</td>
+<td>History not loaded from db.sfi.org yet</td>
+</tr>
+</tbody>
+</table>
+<p>The key on the page only lists the marks that appear. <strong>Missed</strong> counts the ✕ months; the same count appears on each chapter's card in <a href="../regional-dashboard/#chapter-standing">Chapter Standing</a>.</p>
+<p><strong>Export CSV</strong> downloads the grid, one row per chapter.</p>
+<div class="admonition note">
+<p class="admonition-title">Chapters new to the report</p>
+<p>COMPASS loads each chapter's history from db.sfi.org a few chapters a night, COMPASS ships first. Until a chapter's history is in, its earlier months show <strong>·</strong> and its missed count is left blank rather than guessed.</p>
+</div>
 <h2 id="activity-summary">Activity Summary<a class="headerlink" href="#activity-summary" title="Permanent link">&para;</a></h2>
 <p>Events, attendance and uniform compliance across the region.</p>
 <p><img alt="Activity Summary" src="../../img/Region%20-%20Activity%20Report.png" /></p>
