@@ -4,6 +4,9 @@ The SFI Eligibility Sync pulls current membership status, OTS/OCC completions, a
 
 Go to **Command Dashboard → SFI Database Sync** to sync your own ship.
 
+!!! info "COMPASS also syncs every member each week"
+    You don't have to remember to sync. Every night COMPASS checks about 350 members against db.sfi.org, never-checked and longest-ago first, so every active member is refreshed about once a week. A manual sync still works at any time and is the quick way to pick up a change today. See [The nightly sync](#the-nightly-sync).
+
 !!! note "Other ships in your region"
     The Regional Dashboard doesn't link to other ships' sync pages. To sync one member on another ship, open their record (Regional Dashboard → the ship's **Roster** → the member) and click **Sync SFI Data**. A full-ship sync for another chapter is run by that ship's CO or XO.
 
@@ -63,12 +66,31 @@ Members with warnings or missing requirements will stand out visually — use th
 
 ---
 
+## The nightly sync
+
+Each night COMPASS reads db.sfi.org's eligibility page for about 350 members, the ones it hasn't checked yet or checked longest ago, and skips anyone synced in the last six days (a manual sync counts). It updates the same things a manual sync does: membership expiration, OTS and OCC, affiliations, SFDPP, academy courses, awards and rank.
+
+### Rank
+
+db.sfi.org is the official record of rank, so the nightly sync brings COMPASS into line with it:
+
+| db.sfi.org shows | What COMPASS does |
+|---|---|
+| **The same rank** | Takes db.sfi.org's date of rank if it differs. |
+| **A higher rank** | Applies it as an approved promotion. The member is congratulated only if they're on a COMPASS ship and db.sfi.org dates the promotion within the last 14 days; an older promotion is COMPASS catching up, and is applied quietly. |
+| **A lower rank**, member on a ship | Leaves the rank alone and asks the ship's CO and XO (the RC, if the ship has no CO) to decide on the **Rank Differences** page linked from the notice: accept db.sfi.org's rank, or keep COMPASS's and correct db.sfi.org. Each difference is asked about once. |
+| **A lower rank**, member with no ship | Takes db.sfi.org's rank. |
+
+A difference closes by itself as soon as the two ranks agree again.
+
+---
+
 ## How Often to Sync
 
-Run a sync at least monthly — ideally before processing any promotions or submitting regional reports. Since OTS and OCC completions in db.sfi.org are what gate officer promotions, stale data here is the most common cause of "member shows ineligible but should qualify" issues.
+The nightly sync keeps everyone within about a week of db.sfi.org. Sync by hand when you need today's data: before processing a promotion, or when a member has just finished training.
 
 !!! tip
-    If a crew member just completed OTS or OCC, run an individual sync for that member immediately rather than waiting for the monthly sync. The sync is fast for a single member.
+    If a crew member just completed OTS or OCC, run an individual sync for that member rather than waiting for the nightly sync to reach them. The sync is fast for a single member.
 
 ---
 

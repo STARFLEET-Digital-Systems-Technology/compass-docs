@@ -139,3 +139,5 @@ Contact your RC to resolve. Crew can only have one active assignment at a time.
 
 **Roster import shows a member with the wrong rank.**
 db.sfi.org is the source of truth for rank. If the rank is wrong in SFI's database, it needs to be corrected there first, then re-imported.
+
+COMPASS also checks every member's rank against db.sfi.org about once a week. A higher rank there is applied automatically. A **lower** rank is never applied on its own: you and your XO get a notice linking to **Rank Differences**, where you either accept db.sfi.org's rank or keep COMPASS's and correct db.sfi.org. See [SFI Eligibility Sync](../rc-guide/sfi-eligibility-sync.md#rank).

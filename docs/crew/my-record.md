@@ -90,7 +90,7 @@ The PDF contains:
 
 ### Sync My SFI Data
 
-COMPASS checks db.sfi.org on its own, but you can refresh your record yourself at any time:
+COMPASS checks your record against db.sfi.org about once a week, but you can refresh it yourself at any time:
 
 1. Click **Sync My SFI Data** on My Record (or on your Profile).
 2. Enter your **db.sfi.org** username and password.
@@ -103,7 +103,7 @@ Your SFI password is used once for this check and is never stored.
 | What's wrong | How to fix it |
 |---|---|
 | Name, email or phone | Update it on [db.sfi.org](https://db.sfi.org). It reaches COMPASS the next time your command team imports the roster. |
-| Rank | Rank comes from promotions recorded in COMPASS and from db.sfi.org through your command team's roster import. If it's wrong, tell your CO. |
+| Rank | Rank comes from promotions recorded in COMPASS and from db.sfi.org, which COMPASS checks about once a week. If it's wrong, tell your CO. |
 | Membership expiration, OTS or OCC | Click **Sync My SFI Data**. |
 | A missing event | Attendance is entered by your command team after the event, and only approved events count. Ask your CO. |
 | A missing award | Awards are recorded once SFI confirms them. Ask your CO if one is overdue. |

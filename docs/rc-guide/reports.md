@@ -1,6 +1,6 @@
 # Regional Reports
 
-Regional reports pull together figures from every chapter in your region. Each one can be narrowed to a single ship, and four of them export to CSV for spreadsheets or your own reporting.
+Regional reports pull together figures from every chapter in your region. Most can be narrowed to a single ship, and five of them export to CSV for spreadsheets or your own reporting.
 
 !!! note "About the screenshots"
     The screenshots on this page come from a test copy of COMPASS.
@@ -14,19 +14,40 @@ Regional reports pull together figures from every chapter in your region. Each o
 | View regional reports | RC, VRC, RCOS, RCOO, RAO, RCOC, RSHOO, RDL and RSS |
 | Export to CSV | RC, VRC, RCOS, RCOO and RAO |
 
-Every report covers **your own region**. Fleet officers who oversee several regions can choose which region to view.
+Every report covers **your own region**. Fleet officers and admins who can see more than one region get a **Region** selector at the top of every report; the region you pick stays selected as you move between reports.
 
 ---
 
 ## Opening the reports
 
-Go to **Regional Dashboard → Regional Actions → Regional Reports**.
+Go to **Regional Dashboard → Regional Actions → Reports**.
 
 ![Regional Reports](../img/Region - Reports.png)
 
-Every report has a **Ship** filter at the top. Leave it on **All Ships (Region)** for the whole region, or pick one chapter. Where a report has an **Export CSV** button, the export uses the same filters you've chosen.
+Most reports have a **Ship** filter at the top. Leave it on **All Ships (Region)** for the whole region, or pick one chapter. Where a report has an **Export CSV** button, the export uses the same filters you've chosen.
 
 ---
+
+## MSR History
+
+Every active chapter in your region, on COMPASS or not, with a month-by-month record of its Monthly Status Reports for the last 12 months. COMPASS ships are listed first. db.sfi.org is the record; COMPASS reads it every night, and the page says when it last did.
+
+Each month is the month a report **covers**. db.sfi.org files a report under the following month's date: the report for November's activity appears there dated December 1, and shows here under November. The last column, **now**, is the report due by the 10th of this month.
+
+| Mark | Meaning |
+|---|---|
+| ✓ | Submitted and reviewed by fleet |
+| ● | Submitted |
+| ✕ | No MSR on db.sfi.org |
+| – | Before the chapter was commissioned or first reported |
+| · | History not loaded from db.sfi.org yet |
+
+The key on the page only lists the marks that appear. **Missed** counts the ✕ months; the same count appears on each chapter's card in [Chapter Standing](regional-dashboard.md#chapter-standing).
+
+**Export CSV** downloads the grid, one row per chapter.
+
+!!! note "Chapters new to the report"
+    COMPASS loads each chapter's history from db.sfi.org a few chapters a night, COMPASS ships first. Until a chapter's history is in, its earlier months show **·** and its missed count is left blank rather than guessed.
 
 ## Activity Summary
 

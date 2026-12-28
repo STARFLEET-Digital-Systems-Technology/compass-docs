@@ -1,79 +1,137 @@
 # Regional Dashboard
 
-The Regional Dashboard is your view of every chapter in your region: what needs your attention, how each ship is doing, and shortcuts to the regional tools.
+The Regional Dashboard is your view of every chapter in your region, on COMPASS or not: what is waiting on you, which chapters are in trouble with SFI's reporting and command rules, and how much each ship uses COMPASS.
 
 Go to **Regional Dashboard** under **Dashboards** in the left navigation. It appears for regional staff (RC, VRC, RCOS, RCOO, RAO and RCOC) and for fleet officers who oversee regions.
 
-!!! note "About the screenshots"
-    The screenshots on this page come from a test copy of COMPASS. Member names are blurred.
+!!! info "Where the figures come from"
+    db.sfi.org is SFI's official record, and COMPASS reads it every night: each chapter's MSRs and member count, and every member's training and rank. A chapter that has just joined, or a change made on db.sfi.org today, shows up after the next night's read.
 
 ---
 
-## Header and Summary
+## Header
 
-![Region header, Attention Required and summary](../img/Regional Dashboard - Header.png)
+The top of the page shows your region's name and the states it covers.
 
-The top of the page shows your region's name, the states it covers, and your regional role.
+!!! tip "Fleet officers and admins"
+    If you can see more than one region, a **region selector** appears beside the heading. Pick a region to switch the whole dashboard to it.
 
-!!! tip "Fleet officers"
-    If your role covers more than one region, a **region selector** appears beside the heading. Pick a region to switch the whole dashboard to it.
+---
 
-### Attention Required
+## Regional Command
 
-This panel appears only when something needs action, with a badge showing the total count. Each tile links to where you deal with it:
+What is waiting on **you**. Each tile shows a count and opens the place you deal with it:
 
 | Tile | What it means |
 |---|---|
 | **Pending Promotions** | O-6 and above promotions waiting for RC action. Opens [Regional Promotions](promotions.md). |
+| **Send to Fleet** | Flag promotion nominations you've recommended that still need sending to the fleet by hand. |
 | **Ship Join Requests** | Established chapters asking to join COMPASS. |
 | **Award Nominations** | Nominations waiting for regional action. See [Awards](awards.md). |
 | **Annual Award Nominations** | Annual award nominations waiting for your regional selection. |
-| **Expired Memberships** | Crew across your region whose SFI membership has expired. Opens the regional crew report. |
-| **Inactive Ships** | Operating ships with no events in the last 60 days. |
 
-While an Annual Awards cycle is open, a **Nominations Open** notice also appears here, with the fleet's target date.
-
-### Summary bar
-
-Four totals for the region:
-
-- **Active Ships** — chapters that are operating, including chapters-in-training (shakedown)
-- **Total Personnel** — active crew on those ships. Crew of chapters-in-training are not counted here, even though their ships are counted under Active Ships.
-- **Events (30 Days)** — events held in the last 30 days
-- **Unassigned Members** — members in your region with no ship. Click it to open the unassigned members dashboard. A "+ *n* pending ship" line counts unassigned members attached to a ship that is still being set up in COMPASS.
+Only tiles with something waiting are shown. When nothing is, the panel says **Nothing is waiting on you right now.** While an Annual Awards cycle is open, a **Nominations Open** notice also appears here, with the fleet's target date.
 
 ---
 
-## Fleet Status
+## Region at a glance
 
-![Fleet Status ship cards](../img/Regional Dashboard - Fleet Status.png)
+Five figures for the whole region:
 
-Every active ship in your region gets a card, largest crew first. Each card shows:
-
-- **Crew**, **Events/30d**, **Upcoming** events, and **Expired** memberships
-- The **CO** and **XO** (or "Vacant"), and how long it has been since the ship's last event
-- Links to that ship's **Roster**, **Events** and **Positions**, plus **Status** if you can manage ship status
-- A **pending** count if the ship has events waiting for approval
-
-### Health indicator
-
-The coloured dot in each card's corner is a quick health check. COMPASS counts three warning signs:
-
-1. One or more crew have an **expired membership**
-2. **No events in the last 60 days** (or no events at all)
-3. **Fewer than 5 active crew**
-
-| Indicator | Warning signs |
+| Figure | What it shows |
 |---|---|
-| 🟢 **Healthy** | None |
-| 🟡 **Attention** | One |
-| 🔴 **Critical** | Two or more |
+| **Critical · Attention · Good** | How many chapters are at each level of [Chapter Standing](#chapter-standing). Click it to jump there. |
+| **MSRs in** | How many chapters have filed last month's Monthly Status Report, out of those COMPASS has MSR data for, and the deadline (the 10th). |
+| **Active members** | Members across the region's chapters. Uses db.sfi.org's count where COMPASS has it, otherwise the COMPASS roster. |
+| **Chapters on COMPASS** | How many of the region's chapters use COMPASS, and how many of those are actively using it. Click it to open [COMPASS Use](#compass-use). |
+| **Unassigned members** | Members in your region with no ship. Opens the unassigned members dashboard. A "+ *n* awaiting a ship" line counts members waiting for a chapter that isn't on COMPASS yet. |
 
-The indicator is a prompt for a conversation with the CO, not a judgement. A small chapter that meets regularly can show "Attention" simply because it has fewer than five members.
+If any CO or XO in the region has privacy training (SFDPP) running out soon, a line below the figures says how many still need to renew. This is a reminder only; it doesn't affect anyone's standing.
+
+---
+
+## Regional Actions
+
+Shortcuts to the regional tools, as tiles. Which tiles you see depends on your role, and a badge shows how many items are waiting.
+
+| Tile | Use it to |
+|---|---|
+| **Promotions** | Review O-6 and above promotion requests. See [Promotions (RC)](promotions.md). |
+| **Reports** | MSR history, crew, activity and the other [regional reports](reports.md). |
+| **Regional Positions** | Assign the RC, VRC and regional staff positions. See [Regional Positions](positions.md). |
+| **Unassigned** | Manage members in your region with no ship. See [Unassigned Members](unassigned-members.md). |
+| **Chapters-in-Training** | Shakedown chapters and onboarding. See [Chapters-in-Training](chapters-in-training.md). |
+| **Join Requests** | Review established ships asking to join COMPASS. |
+| **Awards** | Review award nominations. See [Awards (RC)](awards.md). |
+| **Regional Events** | View and manage regional events. See [Regional and Fleet Events](events.md). |
+| **SFDPP Training** | Track crew privacy training. |
+| **Manage Regional Awards** | Create and manage awards specific to your region. See [Creating Regional Awards](regional-awards.md). |
+
+---
+
+## Chapter Standing
+
+Every chapter in your region, including chapters that don't use COMPASS, measured against SFI's own rule for a **Deployed** chapter (Member Handbook, section 05:01): it reports on time, has at least 10 active members, and has a CO and XO who hold OTS, OCC and current privacy training (SFDPP). A chapter that falls short of that rule can be placed on Stand-By.
+
+Chapters are listed worst first, with COMPASS ships ahead of the rest at each level. The buttons at the top filter the list to one level.
+
+| Level | Meaning |
+|---|---|
+| 🔴 **Critical** | At least one problem that is grounds for Stand-By. |
+| 🟡 **Attention** | Close to a problem, but not there yet. |
+| 🟢 **Good standing** | Meets every check COMPASS can see. |
+
+### What is checked
+
+| Check | Critical | Attention |
+|---|---|---|
+| **This month's MSR** (last month's activity, due by the 10th) | Not filed after the 10th | — |
+| **MSRs in the last 12 months** | Two or more missed | One missed |
+| **Active members** (db.sfi.org's count where known) | Under 10 (under 3 for a Reserve chapter) | 10 or 11: one lapse from falling under |
+| **CO and XO** | Post vacant, or no OTS, OCC or SFDPP on record, or SFDPP lapsed | — |
+| **Ship status** | On Stand-By or Dry-Dock with SFI | — |
+
+Each card lists the reasons for its level in plain words, for example "October MSR not filed (was due Nov 10)" or "XO has no OCC on record", so you can see what the conversation with the CO should be about.
+
+Some things are shown in grey as notes and never count against a chapter:
+
+- An MSR that isn't due yet (before the 10th).
+- A CO's or XO's SFDPP renewal coming up in the next 60 days.
+- Information COMPASS hasn't read yet, such as MSR history that is still loading or training it hasn't checked.
+- For a chapter not on COMPASS: its CO and XO qualifications, which COMPASS can't see.
+
+**Chapters-in-training** aren't held to the 10-member rule; their card shows progress instead, such as "7 of 10 members needed to commission".
+
+### On each card
+
+- The chapter's name and registry, or **Not on COMPASS**, plus a tag for a non-standard status (In training, Stand-By, Dry-Docked, Restricted, Reserve) and its commission date where known.
+- **Members**, this month's **MSR** (in, not in, or no data), and **Missed** MSRs out of the months counted. The count starts at the chapter's commission date, so a new chapter isn't marked down for months before it existed.
+- For COMPASS ships: the **CO** and **XO** (or "Vacant") and links to the ship's **Roster**, **Events** and **Positions**, plus **Status** if you can manage ship status.
+
+The **MSR history** link above the list opens the [month-by-month report](reports.md#msr-history).
+
+!!! note "This is SFI's rule, not a COMPASS score"
+    Chapter Standing says nothing about whether a chapter uses COMPASS. A chapter that meets every week, reports on time and keeps its command trained is in good standing even if it has never logged in.
 
 ### Non-Operational Ships
 
-Ships that are dry-docked, in reserve, decommissioned or otherwise not operating don't get a card. If your region has any, a **Non-Operational Ships** button appears below Fleet Status with a count. It opens a list of those ships and their status, with a **Manage Status** link for officers who can change it.
+Withdrawn, decommissioned and other ships that are no longer operating don't get a card. If your region has any, a **Non-Operational Ships** button appears with a count. It opens a list of those ships and their status, with a **Manage Status** link for officers who can change it.
+
+---
+
+## COMPASS Use
+
+A separate, folded section (click it to open) showing how much each COMPASS ship uses COMPASS, judged on what its command team does:
+
+| Use | Meaning |
+|---|---|
+| **Active** | Events logged in the last 60 days **and** the CO or XO signed in within 30 days |
+| **Light** | One of those two |
+| **Not using COMPASS** | Neither |
+
+The table also shows each ship's events in the last 60 days, its last event, when the CO and XO last signed in, the share of crew who signed in during the last 90 days, and how many expired members are still on its roster. Chapters not on COMPASS are listed at the end.
+
+Low use is never a problem with the chapter. It means the ship may want help with COMPASS.
 
 ---
 
@@ -83,31 +141,8 @@ Ships that are dry-docked, in reserve, decommissioned or otherwise not operating
 
 A chart with two tabs:
 
-- **Crew Distribution** — active crew on each ship
-- **Events (90 Days)** — events each ship has held in the last 90 days
-
----
-
-## Regional Actions
-
-![Regional Actions panel](../img/Regional Dashboard - Regional Actions.png)
-
-Shortcuts to the regional tools. Which ones you see depends on your role.
-
-| Link | Use it to |
-|---|---|
-| **Regional Promotions** | Review O-6 and above promotion requests. See [Promotions (RC)](promotions.md). |
-| **Regional Reports** | Run cross-ship reports for the region. |
-| **Set Regional Positions** | Assign the RC, VRC and regional staff positions. |
-| **Unassigned Members** | Manage members in your region with no ship. See [Unassigned Member Promotions](unassigned-promotions.md). |
-| **Chapters-in-Training** | Manage shakedown chapters and onboarding. |
-| **Ship Join Requests** | Review established ships asking to join COMPASS. |
-| **Regional Awards** | Review award nominations. See [Awards (RC)](awards.md). |
-| **Regional Events** | View and manage regional events. |
-| **SFDPP Training** | Track crew privacy training compliance. |
-| **Manage Regional Awards** | Create and manage awards specific to your region. |
-
-A badge on a link shows how many items are waiting there.
+- **Crew Distribution**: active crew on each ship
+- **Events (90 Days)**: events each ship has held in the last 90 days
 
 ---
 
@@ -129,7 +164,7 @@ The five most recent promotions in your region, followed by the eight most recen
 
 When you hold both a ship role (CO or XO) and a regional role, the left navigation shows both **Command Dashboard** and **Regional Dashboard**:
 
-- **Command Dashboard** — your own ship only
-- **Regional Dashboard** — every ship in your region
+- **Command Dashboard**: your own ship only
+- **Regional Dashboard**: every chapter in your region
 
 You can move between them freely.
