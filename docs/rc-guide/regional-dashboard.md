@@ -9,7 +9,14 @@ Go to **Regional Dashboard** under **Dashboards** in the left navigation. It app
 
 ---
 
+!!! note "About the screenshots"
+    The screenshots on this page come from a test copy of COMPASS. Member names are blurred.
+
+---
+
 ## Header
+
+![Region header, Regional Command and Region at a glance](../img/Regional Dashboard - Header.png)
 
 The top of the page shows your region's name and the states it covers.
 
@@ -52,6 +59,8 @@ If any CO or XO in the region has privacy training (SFDPP) running out soon, a l
 
 ## Regional Actions
 
+![Regional Actions tiles](../img/Regional Dashboard - Regional Actions.png)
+
 Shortcuts to the regional tools, as tiles. Which tiles you see depends on your role, and a badge shows how many items are waiting.
 
 | Tile | Use it to |
@@ -72,6 +81,8 @@ Shortcuts to the regional tools, as tiles. Which tiles you see depends on your r
 ## Chapter Standing
 
 Every chapter in your region, including chapters that don't use COMPASS, measured against SFI's own rule for a **Deployed** chapter (Member Handbook, section 05:01): it reports on time, has at least 10 active members, and has a CO and XO who hold OTS, OCC and current privacy training (SFDPP). A chapter that falls short of that rule can be placed on Stand-By.
+
+![Chapter Standing cards](../img/Regional Dashboard - Chapter Standing.png)
 
 Chapters are listed worst first, with COMPASS ships ahead of the rest at each level. The buttons at the top filter the list to one level.
 
@@ -122,6 +133,8 @@ Withdrawn, decommissioned and other ships that are no longer operating don't get
 ## COMPASS Use
 
 A separate, folded section (click it to open) showing how much each COMPASS ship uses COMPASS, judged on what its command team does:
+
+![COMPASS Use table](../img/Regional Dashboard - COMPASS Use.png)
 
 | Use | Meaning |
 |---|---|
